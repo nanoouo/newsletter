@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">newsletter</string>
+    <string name="email_hint">Your Email</string>
+    <string name="subscription">Subscription</string>
+    <string name="confirm_button_text">Confirm</string>
+</resources>
